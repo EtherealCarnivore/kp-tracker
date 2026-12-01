@@ -2,142 +2,56 @@
   "source": "INTERMAGNET Balkan Stations",
   "methodology": "Regional K-index from ground magnetometer H-component disturbance (PAG, SUA, GCK, PEG)",
   "k_scale": "Per-station IAGA K9: PAG=355, SUA=373, GCK=378, PEG=323 nT",
-  "last_updated": "2026-11-30T16:01:27.627Z",
+  "last_updated": "2026-12-01T07:10:54.184Z",
   "status": "ok",
   "current": {
-    "balkan_k": 2.02,
-    "time_tag": "2026-11-30 15:00:00",
+    "balkan_k": 1.11,
+    "time_tag": "2026-12-01 06:00:00",
     "activity_level": "quiet",
-    "station_count": 1
+    "station_count": 2
   },
-  "max_24h": 3.99,
+  "max_24h": 1.11,
   "windows_3h": [
     {
-      "time_tag": "2026-11-29 00:00:00",
-      "balkan_k": 3.42,
-      "balkan_k_max": 3.42,
-      "station_count": 1,
-      "stations": [
-        {
-          "code": "GCK",
-          "k": 3.42,
-          "disturbance_nt": 21.4
-        }
-      ]
-    },
-    {
-      "time_tag": "2026-11-29 03:00:00",
-      "balkan_k": 2.39,
-      "balkan_k_max": 2.39,
-      "station_count": 1,
-      "stations": [
-        {
-          "code": "GCK",
-          "k": 2.39,
-          "disturbance_nt": 10.5
-        }
-      ]
-    },
-    {
-      "time_tag": "2026-11-29 06:00:00",
-      "balkan_k": 2.27,
-      "balkan_k_max": 2.27,
-      "station_count": 1,
-      "stations": [
-        {
-          "code": "GCK",
-          "k": 2.27,
-          "disturbance_nt": 9.6
-        }
-      ]
-    },
-    {
-      "time_tag": "2026-11-29 09:00:00",
-      "balkan_k": 2.39,
-      "balkan_k_max": 2.39,
-      "station_count": 1,
-      "stations": [
-        {
-          "code": "GCK",
-          "k": 2.39,
-          "disturbance_nt": 10.5
-        }
-      ]
-    },
-    {
-      "time_tag": "2026-11-29 12:00:00",
-      "balkan_k": 1.79,
-      "balkan_k_max": 1.79,
-      "station_count": 1,
-      "stations": [
-        {
-          "code": "GCK",
-          "k": 1.79,
-          "disturbance_nt": 6.8
-        }
-      ]
-    },
-    {
-      "time_tag": "2026-11-29 15:00:00",
-      "balkan_k": 3.99,
-      "balkan_k_max": 3.99,
-      "station_count": 1,
-      "stations": [
-        {
-          "code": "GCK",
-          "k": 3.99,
-          "disturbance_nt": 30.1
-        }
-      ]
-    },
-    {
-      "time_tag": "2026-11-29 18:00:00",
-      "balkan_k": 2.15,
-      "balkan_k_max": 2.15,
-      "station_count": 1,
-      "stations": [
-        {
-          "code": "GCK",
-          "k": 2.15,
-          "disturbance_nt": 8.7
-        }
-      ]
-    },
-    {
-      "time_tag": "2026-11-29 21:00:00",
-      "balkan_k": 1.51,
-      "balkan_k_max": 1.51,
-      "station_count": 1,
-      "stations": [
-        {
-          "code": "GCK",
-          "k": 1.51,
-          "disturbance_nt": 5.7
-        }
-      ]
-    },
-    {
-      "time_tag": "2026-11-30 00:00:00",
-      "balkan_k": 0.56,
-      "balkan_k_max": 0.56,
+      "time_tag": "2026-12-01 00:00:00",
+      "balkan_k": 0.81,
+      "balkan_k_max": 0.82,
       "station_count": 2,
       "stations": [
         {
           "code": "PAG",
-          "k": 0.56,
-          "disturbance_nt": 2
+          "k": 0.82,
+          "disturbance_nt": 2.9
         },
         {
           "code": "SUA",
-          "k": 0.56,
-          "disturbance_nt": 2.1
+          "k": 0.8,
+          "disturbance_nt": 3
         }
       ]
     },
     {
-      "time_tag": "2026-11-30 03:00:00",
-      "balkan_k": 1.32,
-      "balkan_k_max": 1.37,
+      "time_tag": "2026-12-01 03:00:00",
+      "balkan_k": 1.05,
+      "balkan_k_max": 1.21,
+      "station_count": 2,
+      "stations": [
+        {
+          "code": "PAG",
+          "k": 1.21,
+          "disturbance_nt": 4.3
+        },
+        {
+          "code": "SUA",
+          "k": 0.89,
+          "disturbance_nt": 3.3
+        }
+      ]
+    },
+    {
+      "time_tag": "2026-12-01 06:00:00",
+      "balkan_k": 1.11,
+      "balkan_k_max": 1.27,
       "station_count": 2,
       "stations": [
         {
@@ -147,65 +61,8 @@
         },
         {
           "code": "SUA",
-          "k": 1.37,
-          "disturbance_nt": 5.1
-        }
-      ]
-    },
-    {
-      "time_tag": "2026-11-30 06:00:00",
-      "balkan_k": 2.34,
-      "balkan_k_max": 2.56,
-      "station_count": 2,
-      "stations": [
-        {
-          "code": "PAG",
-          "k": 2.11,
-          "disturbance_nt": 7.9
-        },
-        {
-          "code": "SUA",
-          "k": 2.56,
-          "disturbance_nt": 11.6
-        }
-      ]
-    },
-    {
-      "time_tag": "2026-11-30 09:00:00",
-      "balkan_k": 0.91,
-      "balkan_k_max": 0.91,
-      "station_count": 1,
-      "stations": [
-        {
-          "code": "SUA",
-          "k": 0.91,
-          "disturbance_nt": 3.4
-        }
-      ]
-    },
-    {
-      "time_tag": "2026-11-30 12:00:00",
-      "balkan_k": 1.69,
-      "balkan_k_max": 1.69,
-      "station_count": 1,
-      "stations": [
-        {
-          "code": "SUA",
-          "k": 1.69,
-          "disturbance_nt": 6.3
-        }
-      ]
-    },
-    {
-      "time_tag": "2026-11-30 15:00:00",
-      "balkan_k": 2.02,
-      "balkan_k_max": 2.02,
-      "station_count": 1,
-      "stations": [
-        {
-          "code": "SUA",
-          "k": 2.02,
-          "disturbance_nt": 7.6
+          "k": 0.94,
+          "disturbance_nt": 3.5
         }
       ]
     }
@@ -216,7 +73,7 @@
       "name": "Panagjurishte",
       "country": "Bulgaria",
       "status": "ok",
-      "valid_readings": 1900,
+      "valid_readings": 890,
       "k_windows": 3
     },
     {
@@ -224,16 +81,14 @@
       "name": "Surlari",
       "country": "Romania",
       "status": "ok",
-      "valid_readings": 2400,
-      "k_windows": 6
+      "valid_readings": 1870,
+      "k_windows": 3
     },
     {
       "code": "GCK",
       "name": "Grocka",
       "country": "Serbia",
-      "status": "ok",
-      "valid_readings": 1440,
-      "k_windows": 8
+      "status": "no_data"
     },
     {
       "code": "PEG",
