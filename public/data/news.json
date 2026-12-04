@@ -1,13 +1,23 @@
 {
-  "last_updated": "2026-12-03T13:19:55.101Z",
-  "last_check": "2026-12-03T13:19:55.101Z",
-  "count": 7,
+  "last_updated": "2026-12-04T08:34:26.684Z",
+  "last_check": "2026-12-04T08:34:26.684Z",
+  "count": 8,
   "sources": [
     "noaa-swpc",
     "vesti-bg",
     "24chasa-bg"
   ],
   "items": [
+    {
+      "title": "WARNING: Geomagnetic K-index of 4 expected",
+      "excerpt": "Space Weather Message Code: WARK04 Serial Number: 5460 Issue Time: 2026 Dec 04 0430 UTC WARNING: Geomagnetic K-index of 4 expected Valid From: 2026 Dec 04 0429 UTC Valid To: 2026 Dec 04 2359 UTC Warning Conditions: Onset Comment: NOAA Space Weather Scale descriptions can be found",
+      "published": "2026-12-04T04:30:03.690Z",
+      "source": "NOAA SWPC",
+      "source_id": "noaa-swpc",
+      "url": "https://www.swpc.noaa.gov/products/alerts-watches-and-warnings",
+      "lang": "en",
+      "product_id": "K04W"
+    },
     {
       "title": "WATCH: Geomagnetic Storm Category G1 Predicted",
       "excerpt": "Space Weather Message Code: WATA20 Serial Number: 1142 Issue Time: 2026 Dec 02 1703 UTC WATCH: Geomagnetic Storm Category G1 Predicted Highest Storm Level Predicted by Day: Dec 03: None (Below G1) Dec 04: G1 (Minor) Dec 05: G1 (Minor) THIS SUPERSEDES ANY/ALL PRIOR WATCHES IN EFFE",
