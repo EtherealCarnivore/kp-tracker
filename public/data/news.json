@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-09T05:41:17.310Z",
-  "last_check": "2026-12-09T05:41:17.310Z",
-  "count": 4,
+  "last_updated": "2026-12-09T20:52:50.243Z",
+  "last_check": "2026-12-09T20:52:50.243Z",
+  "count": 3,
   "sources": [
     "noaa-swpc",
     "vesti-bg",
@@ -37,16 +37,6 @@
       "url": "https://www.swpc.noaa.gov/products/alerts-watches-and-warnings",
       "lang": "en",
       "product_id": "K04W"
-    },
-    {
-      "title": "WATCH: Geomagnetic Storm Category G1 Predicted",
-      "excerpt": "Space Weather Message Code: WATA20 Serial Number: 1142 Issue Time: 2026 Dec 02 1703 UTC WATCH: Geomagnetic Storm Category G1 Predicted Highest Storm Level Predicted by Day: Dec 03: None (Below G1) Dec 04: G1 (Minor) Dec 05: G1 (Minor) THIS SUPERSEDES ANY/ALL PRIOR WATCHES IN EFFE",
-      "published": "2026-12-02T17:03:10.203Z",
-      "source": "NOAA SWPC",
-      "source_id": "noaa-swpc",
-      "url": "https://www.swpc.noaa.gov/products/alerts-watches-and-warnings",
-      "lang": "en",
-      "product_id": "A20F"
     }
   ]
 }
