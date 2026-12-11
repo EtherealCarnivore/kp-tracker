@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-11T03:23:16.591Z",
-  "last_check": "2026-12-11T03:23:16.591Z",
-  "count": 3,
+  "last_updated": "2026-12-11T20:48:55.742Z",
+  "last_check": "2026-12-11T20:48:55.742Z",
+  "count": 2,
   "sources": [
     "noaa-swpc",
     "vesti-bg",
@@ -22,16 +22,6 @@
       "title": "EXTENDED WARNING: Geomagnetic K-index of 4 expected",
       "excerpt": "Space Weather Message Code: WARK04 Serial Number: 5461 Issue Time: 2026 Dec 04 2313 UTC EXTENDED WARNING: Geomagnetic K-index of 4 expected Extension to Serial Number: 5460 Valid From: 2026 Dec 04 0429 UTC Now Valid Until: 2026 Dec 05 1200 UTC Warning Condition: Persistence NOAA ",
       "published": "2026-12-04T23:13:08.267Z",
-      "source": "NOAA SWPC",
-      "source_id": "noaa-swpc",
-      "url": "https://www.swpc.noaa.gov/products/alerts-watches-and-warnings",
-      "lang": "en",
-      "product_id": "K04W"
-    },
-    {
-      "title": "WARNING: Geomagnetic K-index of 4 expected",
-      "excerpt": "Space Weather Message Code: WARK04 Serial Number: 5460 Issue Time: 2026 Dec 04 0430 UTC WARNING: Geomagnetic K-index of 4 expected Valid From: 2026 Dec 04 0429 UTC Valid To: 2026 Dec 04 2359 UTC Warning Conditions: Onset Comment: NOAA Space Weather Scale descriptions can be found",
-      "published": "2026-12-04T04:30:03.690Z",
       "source": "NOAA SWPC",
       "source_id": "noaa-swpc",
       "url": "https://www.swpc.noaa.gov/products/alerts-watches-and-warnings",
