@@ -2,88 +2,16 @@
   "source": "NIGGG-BAS (Bulgarian Academy of Sciences)",
   "methodology": "Kpm - estimated Kp from ACE satellite data using MAK model",
   "confidence_interval": "±0.63 at 50% probability",
-  "last_updated": "2026-12-17T15:59:33.789Z",
-  "last_check": "2026-12-17T15:59:33.789Z",
+  "last_updated": "2026-12-17T20:29:54.306Z",
+  "last_check": "2026-12-17T20:29:54.306Z",
   "status": "ok",
   "current": {
     "kpm": 2,
-    "time_tag": "2026-12-17 15:45:00",
+    "time_tag": "2026-12-17 20:15:00",
     "activity_level": "quiet"
   },
   "max_24h": 2,
   "entries_15min": [
-    {
-      "time_tag": "2026-12-17 03:45:00",
-      "kpm": 1.33
-    },
-    {
-      "time_tag": "2026-12-17 04:00:00",
-      "kpm": 1.67
-    },
-    {
-      "time_tag": "2026-12-17 04:15:00",
-      "kpm": 1.67
-    },
-    {
-      "time_tag": "2026-12-17 04:30:00",
-      "kpm": 1.67
-    },
-    {
-      "time_tag": "2026-12-17 04:45:00",
-      "kpm": 1.67
-    },
-    {
-      "time_tag": "2026-12-17 05:00:00",
-      "kpm": 1.67
-    },
-    {
-      "time_tag": "2026-12-17 05:15:00",
-      "kpm": 1.67
-    },
-    {
-      "time_tag": "2026-12-17 05:30:00",
-      "kpm": 1.67
-    },
-    {
-      "time_tag": "2026-12-17 05:45:00",
-      "kpm": 1.67
-    },
-    {
-      "time_tag": "2026-12-17 06:00:00",
-      "kpm": 1.67
-    },
-    {
-      "time_tag": "2026-12-17 06:15:00",
-      "kpm": 1.67
-    },
-    {
-      "time_tag": "2026-12-17 06:30:00",
-      "kpm": 1.67
-    },
-    {
-      "time_tag": "2026-12-17 06:45:00",
-      "kpm": 1.67
-    },
-    {
-      "time_tag": "2026-12-17 07:00:00",
-      "kpm": 1.67
-    },
-    {
-      "time_tag": "2026-12-17 07:15:00",
-      "kpm": 1.67
-    },
-    {
-      "time_tag": "2026-12-17 07:30:00",
-      "kpm": 1.67
-    },
-    {
-      "time_tag": "2026-12-17 07:45:00",
-      "kpm": 1.67
-    },
-    {
-      "time_tag": "2026-12-17 08:00:00",
-      "kpm": 1.67
-    },
     {
       "time_tag": "2026-12-17 08:15:00",
       "kpm": 1.67
@@ -207,99 +135,81 @@
     {
       "time_tag": "2026-12-17 15:45:00",
       "kpm": 2
-    }
-  ],
-  "forecast_15min": [
+    },
     {
       "time_tag": "2026-12-17 16:00:00",
-      "kpm": 2,
-      "type": "forecast"
+      "kpm": 2
     },
     {
       "time_tag": "2026-12-17 16:15:00",
-      "kpm": 2,
-      "type": "forecast"
+      "kpm": 2
     },
     {
       "time_tag": "2026-12-17 16:30:00",
-      "kpm": 2,
-      "type": "forecast"
+      "kpm": 1.67
     },
     {
       "time_tag": "2026-12-17 16:45:00",
-      "kpm": 2,
-      "type": "forecast"
+      "kpm": 1.67
     },
     {
       "time_tag": "2026-12-17 17:00:00",
-      "kpm": 2,
-      "type": "forecast"
+      "kpm": 1.67
     },
     {
       "time_tag": "2026-12-17 17:15:00",
-      "kpm": 2,
-      "type": "forecast"
+      "kpm": 1.67
     },
     {
       "time_tag": "2026-12-17 17:30:00",
-      "kpm": 2,
-      "type": "forecast"
+      "kpm": 1.67
     },
     {
       "time_tag": "2026-12-17 17:45:00",
-      "kpm": 2,
-      "type": "forecast"
+      "kpm": 1.67
     },
     {
       "time_tag": "2026-12-17 18:00:00",
-      "kpm": 2,
-      "type": "forecast"
+      "kpm": 1.67
     },
     {
       "time_tag": "2026-12-17 18:15:00",
-      "kpm": 2,
-      "type": "forecast"
+      "kpm": 1.67
     },
     {
       "time_tag": "2026-12-17 18:30:00",
-      "kpm": 2,
-      "type": "forecast"
+      "kpm": 1.67
     },
     {
       "time_tag": "2026-12-17 18:45:00",
-      "kpm": 2,
-      "type": "forecast"
+      "kpm": 1.67
     },
     {
       "time_tag": "2026-12-17 19:00:00",
-      "kpm": 2,
-      "type": "forecast"
+      "kpm": 1.67
     },
     {
       "time_tag": "2026-12-17 19:15:00",
-      "kpm": 2,
-      "type": "forecast"
+      "kpm": 1.67
     },
     {
       "time_tag": "2026-12-17 19:30:00",
-      "kpm": 2,
-      "type": "forecast"
+      "kpm": 1.67
     },
     {
       "time_tag": "2026-12-17 19:45:00",
-      "kpm": 2,
-      "type": "forecast"
+      "kpm": 2
     },
     {
       "time_tag": "2026-12-17 20:00:00",
-      "kpm": 2,
-      "type": "forecast"
+      "kpm": 2
     },
     {
       "time_tag": "2026-12-17 20:15:00",
-      "kpm": 2,
-      "type": "forecast"
-    },
+      "kpm": 2
+    }
+  ],
+  "forecast_15min": [
     {
       "time_tag": "2026-12-17 20:30:00",
       "kpm": 2,
@@ -329,22 +239,105 @@
       "time_tag": "2026-12-17 21:45:00",
       "kpm": 2,
       "type": "forecast"
+    },
+    {
+      "time_tag": "2026-12-17 22:00:00",
+      "kpm": 2,
+      "type": "forecast"
+    },
+    {
+      "time_tag": "2026-12-17 22:15:00",
+      "kpm": 2,
+      "type": "forecast"
+    },
+    {
+      "time_tag": "2026-12-17 22:30:00",
+      "kpm": 2,
+      "type": "forecast"
+    },
+    {
+      "time_tag": "2026-12-17 22:45:00",
+      "kpm": 2,
+      "type": "forecast"
+    },
+    {
+      "time_tag": "2026-12-17 23:00:00",
+      "kpm": 2,
+      "type": "forecast"
+    },
+    {
+      "time_tag": "2026-12-17 23:15:00",
+      "kpm": 2,
+      "type": "forecast"
+    },
+    {
+      "time_tag": "2026-12-17 23:30:00",
+      "kpm": 2,
+      "type": "forecast"
+    },
+    {
+      "time_tag": "2026-12-17 23:45:00",
+      "kpm": 2,
+      "type": "forecast"
+    },
+    {
+      "time_tag": "2026-12-18 00:00:00",
+      "kpm": 2,
+      "type": "forecast"
+    },
+    {
+      "time_tag": "2026-12-18 00:15:00",
+      "kpm": 2,
+      "type": "forecast"
+    },
+    {
+      "time_tag": "2026-12-18 00:30:00",
+      "kpm": 2,
+      "type": "forecast"
+    },
+    {
+      "time_tag": "2026-12-18 00:45:00",
+      "kpm": 2,
+      "type": "forecast"
+    },
+    {
+      "time_tag": "2026-12-18 01:00:00",
+      "kpm": 2,
+      "type": "forecast"
+    },
+    {
+      "time_tag": "2026-12-18 01:15:00",
+      "kpm": 2,
+      "type": "forecast"
+    },
+    {
+      "time_tag": "2026-12-18 01:30:00",
+      "kpm": 2,
+      "type": "forecast"
+    },
+    {
+      "time_tag": "2026-12-18 01:45:00",
+      "kpm": 2,
+      "type": "forecast"
+    },
+    {
+      "time_tag": "2026-12-18 02:00:00",
+      "kpm": 2,
+      "type": "forecast"
+    },
+    {
+      "time_tag": "2026-12-18 02:15:00",
+      "kpm": 2,
+      "type": "forecast"
     }
   ],
   "windows_3h": [
-    {
-      "time_tag": "2026-12-17 03:00:00",
-      "kpm_avg": 1.63,
-      "kpm_max": 1.67,
-      "kpm_latest": 1.67,
-      "readings": 9
-    },
     {
       "time_tag": "2026-12-17 06:00:00",
       "kpm_avg": 1.67,
       "kpm_max": 1.67,
       "kpm_latest": 1.67,
-      "readings": 12
+      "readings": 3
     },
     {
       "time_tag": "2026-12-17 09:00:00",
@@ -362,10 +355,17 @@
     },
     {
       "time_tag": "2026-12-17 15:00:00",
-      "kpm_avg": 1.92,
+      "kpm_avg": 1.81,
+      "kpm_max": 2,
+      "kpm_latest": 1.67,
+      "readings": 12
+    },
+    {
+      "time_tag": "2026-12-17 18:00:00",
+      "kpm_avg": 1.77,
       "kpm_max": 2,
       "kpm_latest": 2,
-      "readings": 4
+      "readings": 10
     }
   ]
 }
