@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-19T02:06:53.887Z",
-  "last_check": "2026-12-19T02:06:53.887Z",
-  "count": 9,
+  "last_updated": "2026-12-19T07:51:42.752Z",
+  "last_check": "2026-12-19T07:51:42.752Z",
+  "count": 7,
   "sources": [
     "noaa-swpc",
     "vesti-bg",
@@ -72,26 +72,6 @@
       "title": "WARNING: Geomagnetic K-index of 4 expected",
       "excerpt": "Space Weather Message Code: WARK04 Serial Number: 5464 Issue Time: 2026 Dec 15 0516 UTC WARNING: Geomagnetic K-index of 4 expected Valid From: 2026 Dec 15 0516 UTC Valid To: 2026 Dec 15 0900 UTC Warning Conditions: Onset Comment: NOAA Space Weather Scale descriptions can be found",
       "published": "2026-12-15T05:16:59.363Z",
-      "source": "NOAA SWPC",
-      "source_id": "noaa-swpc",
-      "url": "https://www.swpc.noaa.gov/products/alerts-watches-and-warnings",
-      "lang": "en",
-      "product_id": "K04W"
-    },
-    {
-      "title": "ALERT: Geomagnetic K-index of 4",
-      "excerpt": "Space Weather Message Code: ALTK04 Serial Number: 2700 Issue Time: 2026 Dec 12 0523 UTC ALERT: Geomagnetic K-index of 4 Threshold Reached: 2026 Dec 12 0523 UTC Synoptic Period: 0300-0600 Active Warning: YES Comment: NOAA Space Weather Scale descriptions can be found at www.swpc.n",
-      "published": "2026-12-12T05:23:33.830Z",
-      "source": "NOAA SWPC",
-      "source_id": "noaa-swpc",
-      "url": "https://www.swpc.noaa.gov/products/alerts-watches-and-warnings",
-      "lang": "en",
-      "product_id": "K04A"
-    },
-    {
-      "title": "WARNING: Geomagnetic K-index of 4 expected",
-      "excerpt": "Space Weather Message Code: WARK04 Serial Number: 5463 Issue Time: 2026 Dec 12 0522 UTC WARNING: Geomagnetic K-index of 4 expected Valid From: 2026 Dec 12 0521 UTC Valid To: 2026 Dec 12 1500 UTC Warning Conditions: Onset Comment: NOAA Space Weather Scale descriptions can be found",
-      "published": "2026-12-12T05:22:00.837Z",
       "source": "NOAA SWPC",
       "source_id": "noaa-swpc",
       "url": "https://www.swpc.noaa.gov/products/alerts-watches-and-warnings",
