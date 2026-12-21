@@ -1,13 +1,63 @@
 {
-  "last_updated": "2026-12-20T22:20:07.675Z",
-  "last_check": "2026-12-20T22:20:07.675Z",
-  "count": 7,
+  "last_updated": "2026-12-21T02:00:53.573Z",
+  "last_check": "2026-12-21T02:00:53.573Z",
+  "count": 12,
   "sources": [
     "noaa-swpc",
     "vesti-bg",
     "24chasa-bg"
   ],
   "items": [
+    {
+      "title": "WARNING: Geomagnetic K-index of 4 expected",
+      "excerpt": "Space Weather Message Code: WARK04 Serial Number: 5468 Issue Time: 2026 Dec 20 2357 UTC WARNING: Geomagnetic K-index of 4 expected Valid From: 2026 Dec 20 2350 UTC Valid To: 2026 Dec 21 1200 UTC Warning Conditions: Onset Comment: NOAA Space Weather Scale descriptions can be found",
+      "published": "2026-12-20T23:57:14.543Z",
+      "source": "NOAA SWPC",
+      "source_id": "noaa-swpc",
+      "url": "https://www.swpc.noaa.gov/products/alerts-watches-and-warnings",
+      "lang": "en",
+      "product_id": "K04W"
+    },
+    {
+      "title": "Space Weather Message Code: WARK04",
+      "excerpt": "Space Weather Message Code: WARK04 Serial Number: 5467 Issue Time: 2026 Dec 20 2356 UTC CANCEL WARNING: Geomagnetic K-index of 4 expected Cancel Serial Number: 5466 Original Issue Time: 2026 Dec 20 2351 UTC Cancelling redundant warning 1/2 NOAA Space Weather Scale descriptions ca",
+      "published": "2026-12-20T23:56:10.083Z",
+      "source": "NOAA SWPC",
+      "source_id": "noaa-swpc",
+      "url": "https://www.swpc.noaa.gov/products/alerts-watches-and-warnings",
+      "lang": "en",
+      "product_id": "K04W"
+    },
+    {
+      "title": "WARNING: Geomagnetic K-index of 4 expected",
+      "excerpt": "Space Weather Message Code: WARK04 Serial Number: 5466 Issue Time: 2026 Dec 20 2351 UTC WARNING: Geomagnetic K-index of 4 expected Valid From: 2026 Dec 20 2350 UTC Valid To: 2026 Dec 21 0600 UTC Warning Conditions: Onset Comment: NOAA Space Weather Scale descriptions can be found",
+      "published": "2026-12-20T23:51:31.303Z",
+      "source": "NOAA SWPC",
+      "source_id": "noaa-swpc",
+      "url": "https://www.swpc.noaa.gov/products/alerts-watches-and-warnings",
+      "lang": "en",
+      "product_id": "K04W"
+    },
+    {
+      "title": "WARNING: Geomagnetic K-index of 4 expected",
+      "excerpt": "Space Weather Message Code: WARK04 Serial Number: 5466 Issue Time: 2026 Dec 20 2351 UTC WARNING: Geomagnetic K-index of 4 expected Valid From: 2026 Dec 20 2350 UTC Valid To: 2026 Dec 21 0600 UTC Warning Conditions: Onset Comment: NOAA Space Weather Scale descriptions can be found",
+      "published": "2026-12-20T23:51:31.280Z",
+      "source": "NOAA SWPC",
+      "source_id": "noaa-swpc",
+      "url": "https://www.swpc.noaa.gov/products/alerts-watches-and-warnings",
+      "lang": "en",
+      "product_id": "K04W"
+    },
+    {
+      "title": "WARNING: Geomagnetic K-index of 4 expected",
+      "excerpt": "Space Weather Message Code: WARK04 Serial Number: 5466 Issue Time: 2026 Dec 20 2351 UTC WARNING: Geomagnetic K-index of 4 expected Valid From: 2026 Dec 20 2350 UTC Valid To: 2026 Dec 21 0600 UTC Warning Conditions: Onset Comment: NOAA Space Weather Scale descriptions can be found",
+      "published": "2026-12-20T23:51:31.277Z",
+      "source": "NOAA SWPC",
+      "source_id": "noaa-swpc",
+      "url": "https://www.swpc.noaa.gov/products/alerts-watches-and-warnings",
+      "lang": "en",
+      "product_id": "K04W"
+    },
     {
       "title": "WATCH: Geomagnetic Storm Category G1 Predicted",
       "excerpt": "Space Weather Message Code: WATA20 Serial Number: 1145 Issue Time: 2026 Dec 18 1457 UTC WATCH: Geomagnetic Storm Category G1 Predicted Highest Storm Level Predicted by Day: Dec 19: None (Below G1) Dec 20: G1 (Minor) Dec 21: G1 (Minor) THIS SUPERSEDES ANY/ALL PRIOR WATCHES IN EFFE",
