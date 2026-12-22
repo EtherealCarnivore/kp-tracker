@@ -2,238 +2,31 @@
   "source": "INTERMAGNET Balkan Stations",
   "methodology": "Regional K-index from ground magnetometer H-component disturbance (PAG, SUA, GCK, PEG)",
   "k_scale": "Per-station IAGA K9: PAG=355, SUA=373, GCK=378, PEG=323 nT",
-  "last_updated": "2026-12-21T19:43:31.867Z",
+  "last_updated": "2026-12-22T02:00:15.324Z",
   "status": "ok",
   "current": {
-    "balkan_k": 1.82,
-    "time_tag": "2026-12-21 18:00:00",
+    "balkan_k": 1.06,
+    "time_tag": "2026-12-22 00:00:00",
     "activity_level": "quiet",
     "station_count": 2
   },
-  "max_24h": 3.18,
+  "max_24h": 1.06,
   "windows_3h": [
     {
-      "time_tag": "2026-12-20 00:00:00",
-      "balkan_k": 1.11,
-      "balkan_k_max": 1.11,
-      "station_count": 1,
-      "stations": [
-        {
-          "code": "GCK",
-          "k": 1.11,
-          "disturbance_nt": 4.2
-        }
-      ]
-    },
-    {
-      "time_tag": "2026-12-20 03:00:00",
-      "balkan_k": 1.2,
-      "balkan_k_max": 1.2,
-      "station_count": 1,
-      "stations": [
-        {
-          "code": "GCK",
-          "k": 1.2,
-          "disturbance_nt": 4.5
-        }
-      ]
-    },
-    {
-      "time_tag": "2026-12-20 06:00:00",
-      "balkan_k": 2.95,
-      "balkan_k_max": 2.95,
-      "station_count": 1,
-      "stations": [
-        {
-          "code": "GCK",
-          "k": 2.95,
-          "disturbance_nt": 14.8
-        }
-      ]
-    },
-    {
-      "time_tag": "2026-12-20 09:00:00",
-      "balkan_k": 1.9,
-      "balkan_k_max": 1.9,
-      "station_count": 1,
-      "stations": [
-        {
-          "code": "GCK",
-          "k": 1.9,
-          "disturbance_nt": 7.2
-        }
-      ]
-    },
-    {
-      "time_tag": "2026-12-20 12:00:00",
-      "balkan_k": 2.21,
-      "balkan_k_max": 2.21,
-      "station_count": 1,
-      "stations": [
-        {
-          "code": "GCK",
-          "k": 2.21,
-          "disturbance_nt": 9.2
-        }
-      ]
-    },
-    {
-      "time_tag": "2026-12-20 15:00:00",
-      "balkan_k": 1.14,
-      "balkan_k_max": 1.14,
-      "station_count": 1,
-      "stations": [
-        {
-          "code": "GCK",
-          "k": 1.14,
-          "disturbance_nt": 4.3
-        }
-      ]
-    },
-    {
-      "time_tag": "2026-12-20 18:00:00",
-      "balkan_k": 1.27,
-      "balkan_k_max": 1.27,
-      "station_count": 1,
-      "stations": [
-        {
-          "code": "GCK",
-          "k": 1.27,
-          "disturbance_nt": 4.8
-        }
-      ]
-    },
-    {
-      "time_tag": "2026-12-20 21:00:00",
-      "balkan_k": 3.13,
-      "balkan_k_max": 3.13,
-      "station_count": 1,
-      "stations": [
-        {
-          "code": "GCK",
-          "k": 3.13,
-          "disturbance_nt": 17.1
-        }
-      ]
-    },
-    {
-      "time_tag": "2026-12-21 00:00:00",
-      "balkan_k": 2.7,
-      "balkan_k_max": 2.7,
-      "station_count": 1,
-      "stations": [
-        {
-          "code": "SUA",
-          "k": 2.7,
-          "disturbance_nt": 12.7
-        }
-      ]
-    },
-    {
-      "time_tag": "2026-12-21 03:00:00",
-      "balkan_k": 2.46,
-      "balkan_k_max": 2.69,
+      "time_tag": "2026-12-22 00:00:00",
+      "balkan_k": 1.06,
+      "balkan_k_max": 1.07,
       "station_count": 2,
       "stations": [
         {
           "code": "PAG",
-          "k": 2.23,
-          "disturbance_nt": 8.7
+          "k": 1.07,
+          "disturbance_nt": 3.8
         },
         {
           "code": "SUA",
-          "k": 2.69,
-          "disturbance_nt": 12.6
-        }
-      ]
-    },
-    {
-      "time_tag": "2026-12-21 06:00:00",
-      "balkan_k": 3.18,
-      "balkan_k_max": 3.23,
-      "station_count": 2,
-      "stations": [
-        {
-          "code": "PAG",
-          "k": 3.23,
-          "disturbance_nt": 17.5
-        },
-        {
-          "code": "SUA",
-          "k": 3.13,
-          "disturbance_nt": 16.8
-        }
-      ]
-    },
-    {
-      "time_tag": "2026-12-21 09:00:00",
-      "balkan_k": 3.15,
-      "balkan_k_max": 3.16,
-      "station_count": 2,
-      "stations": [
-        {
-          "code": "PAG",
-          "k": 3.14,
-          "disturbance_nt": 16.2
-        },
-        {
-          "code": "SUA",
-          "k": 3.16,
-          "disturbance_nt": 17.3
-        }
-      ]
-    },
-    {
-      "time_tag": "2026-12-21 12:00:00",
-      "balkan_k": 3.08,
-      "balkan_k_max": 3.09,
-      "station_count": 2,
-      "stations": [
-        {
-          "code": "PAG",
-          "k": 3.09,
-          "disturbance_nt": 15.5
-        },
-        {
-          "code": "SUA",
-          "k": 3.06,
-          "disturbance_nt": 15.8
-        }
-      ]
-    },
-    {
-      "time_tag": "2026-12-21 15:00:00",
-      "balkan_k": 2.09,
-      "balkan_k_max": 2.11,
-      "station_count": 2,
-      "stations": [
-        {
-          "code": "PAG",
-          "k": 2.11,
-          "disturbance_nt": 7.9
-        },
-        {
-          "code": "SUA",
-          "k": 2.06,
-          "disturbance_nt": 7.9
-        }
-      ]
-    },
-    {
-      "time_tag": "2026-12-21 18:00:00",
-      "balkan_k": 1.82,
-      "balkan_k_max": 2.01,
-      "station_count": 2,
-      "stations": [
-        {
-          "code": "PAG",
-          "k": 1.63,
-          "disturbance_nt": 5.8
-        },
-        {
-          "code": "SUA",
-          "k": 2.01,
-          "disturbance_nt": 7.5
+          "k": 1.05,
+          "disturbance_nt": 3.9
         }
       ]
     }
@@ -244,24 +37,22 @@
       "name": "Panagjurishte",
       "country": "Bulgaria",
       "status": "ok",
-      "valid_readings": 1384,
-      "k_windows": 6
+      "valid_readings": 1218,
+      "k_windows": 1
     },
     {
       "code": "SUA",
       "name": "Surlari",
       "country": "Romania",
       "status": "ok",
-      "valid_readings": 2620,
-      "k_windows": 7
+      "valid_readings": 1550,
+      "k_windows": 1
     },
     {
       "code": "GCK",
       "name": "Grocka",
       "country": "Serbia",
-      "status": "ok",
-      "valid_readings": 1440,
-      "k_windows": 8
+      "status": "no_data"
     },
     {
       "code": "PEG",
