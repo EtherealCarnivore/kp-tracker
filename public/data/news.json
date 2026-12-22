@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-22T01:22:13.080Z",
-  "last_check": "2026-12-22T01:22:13.080Z",
+  "last_updated": "2026-12-22T08:51:01.448Z",
+  "last_check": "2026-12-22T08:51:01.448Z",
   "count": 12,
   "sources": [
     "noaa-swpc",
@@ -8,6 +8,16 @@
     "24chasa-bg"
   ],
   "items": [
+    {
+      "title": "WATCH: Geomagnetic Storm Category G1 Predicted",
+      "excerpt": "Space Weather Message Code: WATA20 Serial Number: 1146 Issue Time: 2026 Dec 22 0538 UTC WATCH: Geomagnetic Storm Category G1 Predicted Highest Storm Level Predicted by Day: Dec 23: None (Below G1) Dec 24: G1 (Minor) Dec 25: None (Below G1) THIS SUPERSEDES ANY/ALL PRIOR WATCHES IN",
+      "published": "2026-12-22T05:38:54.130Z",
+      "source": "NOAA SWPC",
+      "source_id": "noaa-swpc",
+      "url": "https://www.swpc.noaa.gov/products/alerts-watches-and-warnings",
+      "lang": "en",
+      "product_id": "A20F"
+    },
     {
       "title": "WARNING: Geomagnetic K-index of 4 expected",
       "excerpt": "Space Weather Message Code: WARK04 Serial Number: 5468 Issue Time: 2026 Dec 20 2357 UTC WARNING: Geomagnetic K-index of 4 expected Valid From: 2026 Dec 20 2350 UTC Valid To: 2026 Dec 21 1200 UTC Warning Conditions: Onset Comment: NOAA Space Weather Scale descriptions can be found",
@@ -112,16 +122,6 @@
       "title": "WARNING: Geomagnetic K-index of 4 expected",
       "excerpt": "Space Weather Message Code: WARK04 Serial Number: 5465 Issue Time: 2026 Dec 15 1006 UTC WARNING: Geomagnetic K-index of 4 expected Valid From: 2026 Dec 15 1006 UTC Valid To: 2026 Dec 15 1500 UTC Warning Conditions: Onset Comment: NOAA Space Weather Scale descriptions can be found",
       "published": "2026-12-15T10:06:26.887Z",
-      "source": "NOAA SWPC",
-      "source_id": "noaa-swpc",
-      "url": "https://www.swpc.noaa.gov/products/alerts-watches-and-warnings",
-      "lang": "en",
-      "product_id": "K04W"
-    },
-    {
-      "title": "WARNING: Geomagnetic K-index of 4 expected",
-      "excerpt": "Space Weather Message Code: WARK04 Serial Number: 5464 Issue Time: 2026 Dec 15 0516 UTC WARNING: Geomagnetic K-index of 4 expected Valid From: 2026 Dec 15 0516 UTC Valid To: 2026 Dec 15 0900 UTC Warning Conditions: Onset Comment: NOAA Space Weather Scale descriptions can be found",
-      "published": "2026-12-15T05:16:59.363Z",
       "source": "NOAA SWPC",
       "source_id": "noaa-swpc",
       "url": "https://www.swpc.noaa.gov/products/alerts-watches-and-warnings",
