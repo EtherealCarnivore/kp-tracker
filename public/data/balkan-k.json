@@ -2,11 +2,11 @@
   "source": "INTERMAGNET Balkan Stations",
   "methodology": "Regional K-index from ground magnetometer H-component disturbance (PAG, SUA, GCK, PEG)",
   "k_scale": "Per-station IAGA K9: PAG=355, SUA=373, GCK=378, PEG=323 nT",
-  "last_updated": "2026-12-23T17:07:06.013Z",
+  "last_updated": "2026-12-23T22:04:34.872Z",
   "status": "ok",
   "current": {
-    "balkan_k": 3.88,
-    "time_tag": "2026-12-23 15:00:00",
+    "balkan_k": 3.26,
+    "time_tag": "2026-12-23 21:00:00",
     "activity_level": "unsettled",
     "station_count": 2
   },
@@ -208,19 +208,55 @@
     },
     {
       "time_tag": "2026-12-23 15:00:00",
-      "balkan_k": 3.88,
-      "balkan_k_max": 3.94,
+      "balkan_k": 4.41,
+      "balkan_k_max": 4.61,
       "station_count": 2,
       "stations": [
         {
           "code": "PAG",
-          "k": 3.82,
-          "disturbance_nt": 25.9
+          "k": 4.21,
+          "disturbance_nt": 32.9
         },
         {
           "code": "SUA",
-          "k": 3.94,
-          "disturbance_nt": 29
+          "k": 4.61,
+          "disturbance_nt": 43.6
+        }
+      ]
+    },
+    {
+      "time_tag": "2026-12-23 18:00:00",
+      "balkan_k": 4.5,
+      "balkan_k_max": 4.58,
+      "station_count": 2,
+      "stations": [
+        {
+          "code": "PAG",
+          "k": 4.58,
+          "disturbance_nt": 40.8
+        },
+        {
+          "code": "SUA",
+          "k": 4.42,
+          "disturbance_nt": 39.2
+        }
+      ]
+    },
+    {
+      "time_tag": "2026-12-23 21:00:00",
+      "balkan_k": 3.26,
+      "balkan_k_max": 3.35,
+      "station_count": 2,
+      "stations": [
+        {
+          "code": "PAG",
+          "k": 3.35,
+          "disturbance_nt": 19.2
+        },
+        {
+          "code": "SUA",
+          "k": 3.17,
+          "disturbance_nt": 17.5
         }
       ]
     }
@@ -231,16 +267,16 @@
       "name": "Panagjurishte",
       "country": "Bulgaria",
       "status": "ok",
-      "valid_readings": 2458,
-      "k_windows": 6
+      "valid_readings": 2758,
+      "k_windows": 8
     },
     {
       "code": "SUA",
       "name": "Surlari",
       "country": "Romania",
       "status": "ok",
-      "valid_readings": 2460,
-      "k_windows": 6
+      "valid_readings": 2760,
+      "k_windows": 8
     },
     {
       "code": "GCK",
