@@ -1,13 +1,43 @@
 {
-  "last_updated": "2026-12-24T10:17:23.934Z",
-  "last_check": "2026-12-24T10:17:23.934Z",
-  "count": 23,
+  "last_updated": "2026-12-24T17:42:21.160Z",
+  "last_check": "2026-12-24T17:42:21.160Z",
+  "count": 25,
   "sources": [
     "noaa-swpc",
     "vesti-bg",
     "24chasa-bg"
   ],
   "items": [
+    {
+      "title": "WATCH: Geomagnetic Storm Category G1 Predicted",
+      "excerpt": "Space Weather Message Code: WATA20 Serial Number: 1147 Issue Time: 2026 Dec 24 1735 UTC WATCH: Geomagnetic Storm Category G1 Predicted Highest Storm Level Predicted by Day: Dec 25: G1 (Minor) Dec 26: None (Below G1) Dec 27: None (Below G1) THIS SUPERSEDES ANY/ALL PRIOR WATCHES IN",
+      "published": "2026-12-24T17:35:16.893Z",
+      "source": "NOAA SWPC",
+      "source_id": "noaa-swpc",
+      "url": "https://www.swpc.noaa.gov/products/alerts-watches-and-warnings",
+      "lang": "en",
+      "product_id": "A20F"
+    },
+    {
+      "title": "ALERT: Geomagnetic K-index of 5",
+      "excerpt": "Space Weather Message Code: ALTK05 Serial Number: 2069 Issue Time: 2026 Dec 24 1734 UTC ALERT: Geomagnetic K-index of 5 Threshold Reached: 2026 Dec 24 1723 UTC Synoptic Period: 1500-1800 Active Warning: YES Noaa Scale: G1 - Minor Comment: NOAA Scale: G1 - Minor NOAA Space Weather",
+      "published": "2026-12-24T17:34:19.293Z",
+      "source": "NOAA SWPC",
+      "source_id": "noaa-swpc",
+      "url": "https://www.swpc.noaa.gov/products/alerts-watches-and-warnings",
+      "lang": "en",
+      "product_id": "K05A"
+    },
+    {
+      "title": "ALERT: Geomagnetic K-index of 5",
+      "excerpt": "Space Weather Message Code: ALTK05 Serial Number: 2068 Issue Time: 2026 Dec 24 1511 UTC ALERT: Geomagnetic K-index of 5 Threshold Reached: 2026 Dec 24 1459 UTC Synoptic Period: 1200-1500 Active Warning: YES Noaa Scale: G1 - Minor Comment: NOAA Scale: G1 - Minor NOAA Space Weather",
+      "published": "2026-12-24T15:11:04.883Z",
+      "source": "NOAA SWPC",
+      "source_id": "noaa-swpc",
+      "url": "https://www.swpc.noaa.gov/products/alerts-watches-and-warnings",
+      "lang": "en",
+      "product_id": "K05A"
+    },
     {
       "title": "ALERT: Geomagnetic K-index of 5",
       "excerpt": "Space Weather Message Code: ALTK05 Serial Number: 2067 Issue Time: 2026 Dec 24 0807 UTC ALERT: Geomagnetic K-index of 5 Threshold Reached: 2026 Dec 24 0806 UTC Synoptic Period: 0600-0900 Active Warning: YES Noaa Scale: G1 - Minor Comment: NOAA Scale: G1 - Minor NOAA Space Weather",
@@ -222,16 +252,6 @@
       "title": "WATCH: Geomagnetic Storm Category G1 Predicted",
       "excerpt": "Space Weather Message Code: WATA20 Serial Number: 1145 Issue Time: 2026 Dec 18 1457 UTC WATCH: Geomagnetic Storm Category G1 Predicted Highest Storm Level Predicted by Day: Dec 19: None (Below G1) Dec 20: G1 (Minor) Dec 21: G1 (Minor) THIS SUPERSEDES ANY/ALL PRIOR WATCHES IN EFFE",
       "published": "2026-12-18T14:57:31.720Z",
-      "source": "NOAA SWPC",
-      "source_id": "noaa-swpc",
-      "url": "https://www.swpc.noaa.gov/products/alerts-watches-and-warnings",
-      "lang": "en",
-      "product_id": "A20F"
-    },
-    {
-      "title": "Space Weather Message Code: WATA20",
-      "excerpt": "Space Weather Message Code: WATA20 Serial Number: 1144 Issue Time: 2026 Dec 18 1457 UTC CANCEL WATCH: Geomagnetic Storm Category G1 Predicted Cancel Serial Number: 1143 Original Issue Time: 2026 Dec 17 0837 UTC Cancelled Level Predicted: Dec 18 : None (Below G1) Dec 19 : None (Be",
-      "published": "2026-12-18T14:57:25.647Z",
       "source": "NOAA SWPC",
       "source_id": "noaa-swpc",
       "url": "https://www.swpc.noaa.gov/products/alerts-watches-and-warnings",
