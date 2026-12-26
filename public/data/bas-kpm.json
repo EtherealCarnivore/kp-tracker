@@ -2,84 +2,16 @@
   "source": "NIGGG-BAS (Bulgarian Academy of Sciences)",
   "methodology": "Kpm - estimated Kp from ACE satellite data using MAK model",
   "confidence_interval": "±0.63 at 50% probability",
-  "last_updated": "2026-12-26T15:19:23.498Z",
-  "last_check": "2026-12-26T15:19:23.498Z",
+  "last_updated": "2026-12-26T19:36:42.459Z",
+  "last_check": "2026-12-26T19:36:42.459Z",
   "status": "ok",
   "current": {
-    "kpm": 2,
-    "time_tag": "2026-12-26 15:00:00",
+    "kpm": 2.33,
+    "time_tag": "2026-12-26 19:15:00",
     "activity_level": "quiet"
   },
   "max_24h": 2.33,
   "entries_15min": [
-    {
-      "time_tag": "2026-12-26 03:00:00",
-      "kpm": 2
-    },
-    {
-      "time_tag": "2026-12-26 03:15:00",
-      "kpm": 2
-    },
-    {
-      "time_tag": "2026-12-26 03:30:00",
-      "kpm": 2
-    },
-    {
-      "time_tag": "2026-12-26 03:45:00",
-      "kpm": 2
-    },
-    {
-      "time_tag": "2026-12-26 04:00:00",
-      "kpm": 2
-    },
-    {
-      "time_tag": "2026-12-26 04:15:00",
-      "kpm": 2
-    },
-    {
-      "time_tag": "2026-12-26 04:30:00",
-      "kpm": 2
-    },
-    {
-      "time_tag": "2026-12-26 04:45:00",
-      "kpm": 2
-    },
-    {
-      "time_tag": "2026-12-26 05:00:00",
-      "kpm": 2
-    },
-    {
-      "time_tag": "2026-12-26 05:15:00",
-      "kpm": 2
-    },
-    {
-      "time_tag": "2026-12-26 05:30:00",
-      "kpm": 2
-    },
-    {
-      "time_tag": "2026-12-26 05:45:00",
-      "kpm": 2
-    },
-    {
-      "time_tag": "2026-12-26 06:00:00",
-      "kpm": 2
-    },
-    {
-      "time_tag": "2026-12-26 06:15:00",
-      "kpm": 2
-    },
-    {
-      "time_tag": "2026-12-26 06:30:00",
-      "kpm": 2
-    },
-    {
-      "time_tag": "2026-12-26 06:45:00",
-      "kpm": 2
-    },
-    {
-      "time_tag": "2026-12-26 07:00:00",
-      "kpm": 1.67
-    },
     {
       "time_tag": "2026-12-26 07:15:00",
       "kpm": 1.67
@@ -207,144 +139,205 @@
     {
       "time_tag": "2026-12-26 15:00:00",
       "kpm": 2
+    },
+    {
+      "time_tag": "2026-12-26 15:15:00",
+      "kpm": 2
+    },
+    {
+      "time_tag": "2026-12-26 15:30:00",
+      "kpm": 2
+    },
+    {
+      "time_tag": "2026-12-26 15:45:00",
+      "kpm": 2
+    },
+    {
+      "time_tag": "2026-12-26 16:00:00",
+      "kpm": 2
+    },
+    {
+      "time_tag": "2026-12-26 16:15:00",
+      "kpm": 2
+    },
+    {
+      "time_tag": "2026-12-26 16:30:00",
+      "kpm": 2
+    },
+    {
+      "time_tag": "2026-12-26 16:45:00",
+      "kpm": 2
+    },
+    {
+      "time_tag": "2026-12-26 17:00:00",
+      "kpm": 2
+    },
+    {
+      "time_tag": "2026-12-26 17:15:00",
+      "kpm": 2
+    },
+    {
+      "time_tag": "2026-12-26 17:30:00",
+      "kpm": 2
+    },
+    {
+      "time_tag": "2026-12-26 17:45:00",
+      "kpm": 2.33
+    },
+    {
+      "time_tag": "2026-12-26 18:00:00",
+      "kpm": 2.33
+    },
+    {
+      "time_tag": "2026-12-26 18:15:00",
+      "kpm": 2.33
+    },
+    {
+      "time_tag": "2026-12-26 18:30:00",
+      "kpm": 2.33
+    },
+    {
+      "time_tag": "2026-12-26 18:45:00",
+      "kpm": 2.33
+    },
+    {
+      "time_tag": "2026-12-26 19:00:00",
+      "kpm": 2.33
+    },
+    {
+      "time_tag": "2026-12-26 19:15:00",
+      "kpm": 2.33
     }
   ],
   "forecast_15min": [
     {
-      "time_tag": "2026-12-26 15:15:00",
-      "kpm": 2,
-      "type": "forecast"
-    },
-    {
-      "time_tag": "2026-12-26 15:30:00",
-      "kpm": 2,
-      "type": "forecast"
-    },
-    {
-      "time_tag": "2026-12-26 15:45:00",
-      "kpm": 2,
-      "type": "forecast"
-    },
-    {
-      "time_tag": "2026-12-26 16:00:00",
-      "kpm": 2,
-      "type": "forecast"
-    },
-    {
-      "time_tag": "2026-12-26 16:15:00",
-      "kpm": 2,
-      "type": "forecast"
-    },
-    {
-      "time_tag": "2026-12-26 16:30:00",
-      "kpm": 2,
-      "type": "forecast"
-    },
-    {
-      "time_tag": "2026-12-26 16:45:00",
-      "kpm": 2,
-      "type": "forecast"
-    },
-    {
-      "time_tag": "2026-12-26 17:00:00",
-      "kpm": 2,
-      "type": "forecast"
-    },
-    {
-      "time_tag": "2026-12-26 17:15:00",
-      "kpm": 2,
-      "type": "forecast"
-    },
-    {
-      "time_tag": "2026-12-26 17:30:00",
-      "kpm": 2,
-      "type": "forecast"
-    },
-    {
-      "time_tag": "2026-12-26 17:45:00",
-      "kpm": 2,
-      "type": "forecast"
-    },
-    {
-      "time_tag": "2026-12-26 18:00:00",
-      "kpm": 2,
-      "type": "forecast"
-    },
-    {
-      "time_tag": "2026-12-26 18:15:00",
-      "kpm": 2,
-      "type": "forecast"
-    },
-    {
-      "time_tag": "2026-12-26 18:30:00",
-      "kpm": 2,
-      "type": "forecast"
-    },
-    {
-      "time_tag": "2026-12-26 18:45:00",
-      "kpm": 2,
-      "type": "forecast"
-    },
-    {
-      "time_tag": "2026-12-26 19:00:00",
-      "kpm": 2,
-      "type": "forecast"
-    },
-    {
-      "time_tag": "2026-12-26 19:15:00",
-      "kpm": 2,
-      "type": "forecast"
-    },
-    {
       "time_tag": "2026-12-26 19:30:00",
-      "kpm": 2,
+      "kpm": 2.33,
       "type": "forecast"
     },
     {
       "time_tag": "2026-12-26 19:45:00",
-      "kpm": 2,
+      "kpm": 2.33,
       "type": "forecast"
     },
     {
       "time_tag": "2026-12-26 20:00:00",
-      "kpm": 2,
+      "kpm": 2.33,
       "type": "forecast"
     },
     {
       "time_tag": "2026-12-26 20:15:00",
-      "kpm": 2,
+      "kpm": 2.33,
       "type": "forecast"
     },
     {
       "time_tag": "2026-12-26 20:30:00",
-      "kpm": 2,
+      "kpm": 2.33,
       "type": "forecast"
     },
     {
       "time_tag": "2026-12-26 20:45:00",
-      "kpm": 2,
+      "kpm": 2.33,
       "type": "forecast"
     },
     {
       "time_tag": "2026-12-26 21:00:00",
-      "kpm": 2,
+      "kpm": 2.33,
+      "type": "forecast"
+    },
+    {
+      "time_tag": "2026-12-26 21:15:00",
+      "kpm": 2.33,
+      "type": "forecast"
+    },
+    {
+      "time_tag": "2026-12-26 21:30:00",
+      "kpm": 2.33,
+      "type": "forecast"
+    },
+    {
+      "time_tag": "2026-12-26 21:45:00",
+      "kpm": 2.33,
+      "type": "forecast"
+    },
+    {
+      "time_tag": "2026-12-26 22:00:00",
+      "kpm": 2.33,
+      "type": "forecast"
+    },
+    {
+      "time_tag": "2026-12-26 22:15:00",
+      "kpm": 2.33,
+      "type": "forecast"
+    },
+    {
+      "time_tag": "2026-12-26 22:30:00",
+      "kpm": 2.33,
+      "type": "forecast"
+    },
+    {
+      "time_tag": "2026-12-26 22:45:00",
+      "kpm": 2.33,
+      "type": "forecast"
+    },
+    {
+      "time_tag": "2026-12-26 23:00:00",
+      "kpm": 2.33,
+      "type": "forecast"
+    },
+    {
+      "time_tag": "2026-12-26 23:15:00",
+      "kpm": 2.33,
+      "type": "forecast"
+    },
+    {
+      "time_tag": "2026-12-26 23:30:00",
+      "kpm": 2.33,
+      "type": "forecast"
+    },
+    {
+      "time_tag": "2026-12-26 23:45:00",
+      "kpm": 2.33,
+      "type": "forecast"
+    },
+    {
+      "time_tag": "2026-12-27 00:00:00",
+      "kpm": 2.33,
+      "type": "forecast"
+    },
+    {
+      "time_tag": "2026-12-27 00:15:00",
+      "kpm": 2.33,
+      "type": "forecast"
+    },
+    {
+      "time_tag": "2026-12-27 00:30:00",
+      "kpm": 2.33,
+      "type": "forecast"
+    },
+    {
+      "time_tag": "2026-12-27 00:45:00",
+      "kpm": 2.33,
+      "type": "forecast"
+    },
+    {
+      "time_tag": "2026-12-27 01:00:00",
+      "kpm": 2.33,
+      "type": "forecast"
+    },
+    {
+      "time_tag": "2026-12-27 01:15:00",
+      "kpm": 2.33,
       "type": "forecast"
     }
   ],
   "windows_3h": [
     {
-      "time_tag": "2026-12-26 03:00:00",
-      "kpm_avg": 2,
-      "kpm_max": 2,
-      "kpm_latest": 2,
-      "readings": 12
-    },
-    {
       "time_tag": "2026-12-26 06:00:00",
-      "kpm_avg": 1.84,
+      "kpm_avg": 1.76,
       "kpm_max": 2,
       "kpm_latest": 1.67,
-      "readings": 12
+      "readings": 7
     },
     {
       "time_tag": "2026-12-26 09:00:00",
@@ -362,10 +355,17 @@
     },
     {
       "time_tag": "2026-12-26 15:00:00",
-      "kpm_avg": 2,
-      "kpm_max": 2,
-      "kpm_latest": 2,
-      "readings": 1
+      "kpm_avg": 2.03,
+      "kpm_max": 2.33,
+      "kpm_latest": 2.33,
+      "readings": 12
+    },
+    {
+      "time_tag": "2026-12-26 18:00:00",
+      "kpm_avg": 2.33,
+      "kpm_max": 2.33,
+      "kpm_latest": 2.33,
+      "readings": 6
     }
   ]
 }
