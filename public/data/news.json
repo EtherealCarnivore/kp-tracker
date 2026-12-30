@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-29T23:34:25.863Z",
-  "last_check": "2026-12-29T23:34:25.863Z",
+  "last_updated": "2026-12-30T06:18:43.531Z",
+  "last_check": "2026-12-30T06:18:43.531Z",
   "count": 25,
   "sources": [
     "noaa-swpc",
@@ -8,6 +8,16 @@
     "24chasa-bg"
   ],
   "items": [
+    {
+      "title": "WARNING: Geomagnetic K-index of 5 expected",
+      "excerpt": "Space Weather Message Code: WARK05 Serial Number: 2283 Issue Time: 2026 Dec 30 0122 UTC WARNING: Geomagnetic K-index of 5 expected Valid From: 2026 Dec 30 0121 UTC Valid To: 2026 Dec 30 0600 UTC Warning Conditions: Onset Noaa Scale: G1 - Minor Comment: NOAA Scale: G1 - Minor NOAA",
+      "published": "2026-12-30T01:22:07.327Z",
+      "source": "NOAA SWPC",
+      "source_id": "noaa-swpc",
+      "url": "https://www.swpc.noaa.gov/products/alerts-watches-and-warnings",
+      "lang": "en",
+      "product_id": "K05W"
+    },
     {
       "title": "WATCH: Geomagnetic Storm Category G1 Predicted",
       "excerpt": "Space Weather Message Code: WATA20 Serial Number: 1148 Issue Time: 2026 Dec 29 2211 UTC WATCH: Geomagnetic Storm Category G1 Predicted Highest Storm Level Predicted by Day: Dec 30: G1 (Minor) Dec 31: None (Below G1) Jan 01: None (Below G1) THIS SUPERSEDES ANY/ALL PRIOR WATCHES IN",
@@ -247,16 +257,6 @@
       "url": "https://www.swpc.noaa.gov/products/alerts-watches-and-warnings",
       "lang": "en",
       "product_id": "K04W"
-    },
-    {
-      "title": "ALERT: Geomagnetic K-index of 5",
-      "excerpt": "Space Weather Message Code: ALTK05 Serial Number: 2065 Issue Time: 2026 Dec 23 1837 UTC ALERT: Geomagnetic K-index of 5 Threshold Reached: 2026 Dec 23 1800 UTC Synoptic Period: 1800-2100 Active Warning: YES Noaa Scale: G1 - Minor Comment: NOAA Scale: G1 - Minor NOAA Space Weather",
-      "published": "2026-12-23T18:37:35.353Z",
-      "source": "NOAA SWPC",
-      "source_id": "noaa-swpc",
-      "url": "https://www.swpc.noaa.gov/products/alerts-watches-and-warnings",
-      "lang": "en",
-      "product_id": "K05A"
     }
   ]
 }
