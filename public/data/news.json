@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-30T06:18:43.531Z",
-  "last_check": "2026-12-30T06:18:43.531Z",
+  "last_updated": "2026-12-30T15:05:33.019Z",
+  "last_check": "2026-12-30T15:05:33.019Z",
   "count": 25,
   "sources": [
     "noaa-swpc",
@@ -8,6 +8,16 @@
     "24chasa-bg"
   ],
   "items": [
+    {
+      "title": "EXTENDED WARNING: Geomagnetic K-index of 4 expected",
+      "excerpt": "Space Weather Message Code: WARK04 Serial Number: 5476 Issue Time: 2026 Dec 30 1023 UTC EXTENDED WARNING: Geomagnetic K-index of 4 expected Extension to Serial Number: 5475 Valid From: 2026 Dec 29 2147 UTC Now Valid Until: 2026 Dec 30 1800 UTC Warning Condition: Persistence NOAA ",
+      "published": "2026-12-30T10:23:13.947Z",
+      "source": "NOAA SWPC",
+      "source_id": "noaa-swpc",
+      "url": "https://www.swpc.noaa.gov/products/alerts-watches-and-warnings",
+      "lang": "en",
+      "product_id": "K04W"
+    },
     {
       "title": "WARNING: Geomagnetic K-index of 5 expected",
       "excerpt": "Space Weather Message Code: WARK05 Serial Number: 2283 Issue Time: 2026 Dec 30 0122 UTC WARNING: Geomagnetic K-index of 5 expected Valid From: 2026 Dec 30 0121 UTC Valid To: 2026 Dec 30 0600 UTC Warning Conditions: Onset Noaa Scale: G1 - Minor Comment: NOAA Scale: G1 - Minor NOAA",
@@ -247,16 +257,6 @@
       "url": "https://www.swpc.noaa.gov/products/alerts-watches-and-warnings",
       "lang": "en",
       "product_id": "K05W"
-    },
-    {
-      "title": "EXTENDED WARNING: Geomagnetic K-index of 4 expected",
-      "excerpt": "Space Weather Message Code: WARK04 Serial Number: 5471 Issue Time: 2026 Dec 24 0131 UTC EXTENDED WARNING: Geomagnetic K-index of 4 expected Extension to Serial Number: 5470 Valid From: 2026 Dec 23 1332 UTC Now Valid Until: 2026 Dec 24 1500 UTC Warning Condition: Persistence NOAA ",
-      "published": "2026-12-24T01:31:36.803Z",
-      "source": "NOAA SWPC",
-      "source_id": "noaa-swpc",
-      "url": "https://www.swpc.noaa.gov/products/alerts-watches-and-warnings",
-      "lang": "en",
-      "product_id": "K04W"
     }
   ]
 }
