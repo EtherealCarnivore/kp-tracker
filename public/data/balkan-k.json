@@ -2,12 +2,12 @@
   "source": "INTERMAGNET Balkan Stations",
   "methodology": "Regional K-index from ground magnetometer H-component disturbance (PAG, SUA, GCK, PEG)",
   "k_scale": "Per-station IAGA K9: PAG=355, SUA=373, GCK=378, PEG=323 nT",
-  "last_updated": "2027-01-01T15:59:41.427Z",
+  "last_updated": "2027-01-01T22:09:07.983Z",
   "status": "ok",
   "current": {
-    "balkan_k": 2.42,
-    "time_tag": "2027-01-01 15:00:00",
-    "activity_level": "quiet",
+    "balkan_k": 3.48,
+    "time_tag": "2027-01-01 21:00:00",
+    "activity_level": "unsettled",
     "station_count": 2
   },
   "max_24h": 4.21,
@@ -230,37 +230,73 @@
     },
     {
       "time_tag": "2027-01-01 12:00:00",
-      "balkan_k": 2.79,
-      "balkan_k_max": 2.82,
+      "balkan_k": 3.07,
+      "balkan_k_max": 3.13,
       "station_count": 2,
       "stations": [
         {
           "code": "PAG",
-          "k": 2.76,
-          "disturbance_nt": 12.5
+          "k": 3.01,
+          "disturbance_nt": 14.4
         },
         {
           "code": "SUA",
-          "k": 2.82,
-          "disturbance_nt": 13.6
+          "k": 3.13,
+          "disturbance_nt": 16.9
         }
       ]
     },
     {
       "time_tag": "2027-01-01 15:00:00",
-      "balkan_k": 2.42,
-      "balkan_k_max": 2.45,
+      "balkan_k": 3.07,
+      "balkan_k_max": 3.08,
       "station_count": 2,
       "stations": [
         {
           "code": "PAG",
-          "k": 2.39,
-          "disturbance_nt": 9.9
+          "k": 3.08,
+          "disturbance_nt": 15.3
         },
         {
           "code": "SUA",
-          "k": 2.45,
-          "disturbance_nt": 10.8
+          "k": 3.05,
+          "disturbance_nt": 15.7
+        }
+      ]
+    },
+    {
+      "time_tag": "2027-01-01 18:00:00",
+      "balkan_k": 2.67,
+      "balkan_k_max": 2.93,
+      "station_count": 2,
+      "stations": [
+        {
+          "code": "PAG",
+          "k": 2.41,
+          "disturbance_nt": 10
+        },
+        {
+          "code": "SUA",
+          "k": 2.93,
+          "disturbance_nt": 14.4
+        }
+      ]
+    },
+    {
+      "time_tag": "2027-01-01 21:00:00",
+      "balkan_k": 3.48,
+      "balkan_k_max": 3.52,
+      "station_count": 2,
+      "stations": [
+        {
+          "code": "PAG",
+          "k": 3.44,
+          "disturbance_nt": 20.5
+        },
+        {
+          "code": "SUA",
+          "k": 3.52,
+          "disturbance_nt": 22.7
         }
       ]
     }
@@ -271,16 +307,16 @@
       "name": "Panagjurishte",
       "country": "Bulgaria",
       "status": "ok",
-      "valid_readings": 950,
-      "k_windows": 6
+      "valid_readings": 1320,
+      "k_windows": 8
     },
     {
       "code": "SUA",
       "name": "Surlari",
       "country": "Romania",
       "status": "ok",
-      "valid_readings": 2390,
-      "k_windows": 6
+      "valid_readings": 2760,
+      "k_windows": 8
     },
     {
       "code": "GCK",
