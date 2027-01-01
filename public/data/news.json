@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-31T18:42:37.348Z",
-  "last_check": "2026-12-31T18:42:37.348Z",
+  "last_updated": "2027-01-01T00:30:56.353Z",
+  "last_check": "2027-01-01T00:30:56.353Z",
   "count": 16,
   "sources": [
     "noaa-swpc",
@@ -8,6 +8,16 @@
     "24chasa-bg"
   ],
   "items": [
+    {
+      "title": "EXTENDED WARNING: Geomagnetic K-index of 4 expected",
+      "excerpt": "Space Weather Message Code: WARK04 Serial Number: 5481 Issue Time: 2026 Dec 31 2306 UTC EXTENDED WARNING: Geomagnetic K-index of 4 expected Extension to Serial Number: 5480 Valid From: 2026 Dec 29 2147 UTC Now Valid Until: 2027 Jan 01 1200 UTC Warning Condition: Persistence NOAA ",
+      "published": "2026-12-31T23:06:57.070Z",
+      "source": "NOAA SWPC",
+      "source_id": "noaa-swpc",
+      "url": "https://www.swpc.noaa.gov/products/alerts-watches-and-warnings",
+      "lang": "en",
+      "product_id": "K04W"
+    },
     {
       "title": "ALERT: Geomagnetic K-index of 4",
       "excerpt": "Space Weather Message Code: ALTK04 Serial Number: 2706 Issue Time: 2026 Dec 31 1807 UTC ALERT: Geomagnetic K-index of 4 Threshold Reached: 2026 Dec 31 1759 UTC Synoptic Period: 1500-1800 Active Warning: YES Comment: NOAA Space Weather Scale descriptions can be found at www.swpc.n",
@@ -157,16 +167,6 @@
       "url": "https://www.swpc.noaa.gov/products/alerts-watches-and-warnings",
       "lang": "en",
       "product_id": "K04W"
-    },
-    {
-      "title": "ALERT: Geomagnetic K-index of 6",
-      "excerpt": "Space Weather Message Code: ALTK06 Serial Number: 731 Issue Time: 2026 Dec 24 2046 UTC ALERT: Geomagnetic K-index of 6 Threshold Reached: 2026 Dec 24 2040 UTC Synoptic Period: 1800-2100 Active Warning: YES Noaa Scale: G2 - Moderate Comment: NOAA Scale: G2 - Moderate NOAA Space We",
-      "published": "2026-12-24T20:46:40.557Z",
-      "source": "NOAA SWPC",
-      "source_id": "noaa-swpc",
-      "url": "https://www.swpc.noaa.gov/products/alerts-watches-and-warnings",
-      "lang": "en",
-      "product_id": "K06A"
     }
   ]
 }
