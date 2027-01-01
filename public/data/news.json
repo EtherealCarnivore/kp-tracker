@@ -1,13 +1,33 @@
 {
-  "last_updated": "2027-01-01T16:45:50.229Z",
-  "last_check": "2027-01-01T16:45:50.229Z",
-  "count": 16,
+  "last_updated": "2027-01-01T22:43:46.917Z",
+  "last_check": "2027-01-01T22:43:46.917Z",
+  "count": 18,
   "sources": [
     "noaa-swpc",
     "vesti-bg",
     "24chasa-bg"
   ],
   "items": [
+    {
+      "title": "ALERT: Geomagnetic K-index of 4",
+      "excerpt": "Space Weather Message Code: ALTK04 Serial Number: 2707 Issue Time: 2027 Jan 01 2103 UTC ALERT: Geomagnetic K-index of 4 Threshold Reached: 2027 Jan 01 2058 UTC Synoptic Period: 1800-2100 Active Warning: YES Comment: NOAA Space Weather Scale descriptions can be found at www.swpc.n",
+      "published": "2027-01-01T21:03:15.020Z",
+      "source": "NOAA SWPC",
+      "source_id": "noaa-swpc",
+      "url": "https://www.swpc.noaa.gov/products/alerts-watches-and-warnings",
+      "lang": "en",
+      "product_id": "K04A"
+    },
+    {
+      "title": "WARNING: Geomagnetic K-index of 4 expected",
+      "excerpt": "Space Weather Message Code: WARK04 Serial Number: 5482 Issue Time: 2027 Jan 01 1650 UTC WARNING: Geomagnetic K-index of 4 expected Valid From: 2027 Jan 01 1650 UTC Valid To: 2027 Jan 01 2359 UTC Warning Conditions: Onset Comment: NOAA Space Weather Scale descriptions can be found",
+      "published": "2027-01-01T16:50:57.897Z",
+      "source": "NOAA SWPC",
+      "source_id": "noaa-swpc",
+      "url": "https://www.swpc.noaa.gov/products/alerts-watches-and-warnings",
+      "lang": "en",
+      "product_id": "K04W"
+    },
     {
       "title": "EXTENDED WARNING: Geomagnetic K-index of 4 expected",
       "excerpt": "Space Weather Message Code: WARK04 Serial Number: 5481 Issue Time: 2026 Dec 31 2306 UTC EXTENDED WARNING: Geomagnetic K-index of 4 expected Extension to Serial Number: 5480 Valid From: 2026 Dec 29 2147 UTC Now Valid Until: 2027 Jan 01 1200 UTC Warning Condition: Persistence NOAA ",
